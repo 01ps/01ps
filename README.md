@@ -1,37 +1,27 @@
-## Hey, I'm Pedro Santos 👋
+# Hey, I'm Pedro Santos 👋
 
-I'm a web & frontend developer, passionate about learning new things, creative solutions and building amazing web apps.
+**Data Engineering & Software Development**
 
-## Skills
+I'm a software developer passionate about learning new things, finding creative solutions, building reliable data pipelines and turning complex data into meaningful products.
 
-**Languages:** TypeScript, JavaScript
+## 🛠️ Technical Skills
 
-**Frameworks/Libraries:** React.js, Next.js, Three.js, GSAP
+| Area | Technologies |
+|---|---|
+| Data Engineering | Python, SQL, PostgreSQL, CTEs, Window Functions |
+| Databases | PostgreSQL, MongoDB, Supabase |
+| Software Development | TypeScript, JavaScript, Node.js, Express |
+| Frontend | React, Next.js, Tailwind CSS |
+| AI & Automation | RAG, LLMs, LangChain, MCP |
+| Tools | Git, GitHub, Azure, Playwright |
 
-**Backend:** Node.js, Prisma, Supabase, PostgreSQL
+## 📚 Currently Exploring
 
-**Tools:** Git, Figma
+- Data modeling and scalable data pipelines
+- Workflow orchestration and data quality
+- Cloud infrastructure for data engineering
+- Retrieval-Augmented Generation and AI agents
 
-**Design:** HTML5, CSS3, SASS, Tailwind CSS
+## 📫 Let's Connect
 
-**APIs:** Postman, Express
-
-## Contact
-
- - **E-mail:** sales.pedro@proton.me
-
-
-<!--
-**01ps/01ps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://linkedin.com/in/01ps) · [sales.pedro@proton.me](mailto:sales.pedro@proton.me)
