@@ -18,7 +18,7 @@ I'm a web & frontend developer, passionate about learning new things, creative s
 
 ## Contact
 
- - **E-mail:** 04ps@proton.me
+ - **E-mail:** sales.pedro@proton.me
 
 
 <!--
